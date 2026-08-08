@@ -1,7 +1,7 @@
 ---
 title: Algodoo Plus：物体的移动
 published: 2026-01-21
-updated: 2026-06-19
+updated: 2026-08-08
 description: 'Algodoo中关卡的神奇物体是怎么动的……'
 image: ''
 tags: ["Algodoo","代码"]
@@ -56,7 +56,7 @@ vel = [0, math.sin(sim.time) * x];
 1. 函数平移需要确定你的函数经过以下处理后仍有实数解，否则物件会消失。  
 2. 函数平移提高/降低移动速度请同时扩大/缩小 `x₁,y₁,sim.time` 的值。  
 如：`vel = [1 * a, 3 * a * (sim.time * a) ^ 2 + 0.1633334]`  
-3. 若需绘制圆锥曲线，请直接使用 $\left\{\begin{aligned}x&=sin x \\y&=cos x \end{aligned}\right.$ 形式的参数方程。
+3. 若需绘制圆锥曲线，请直接三角换元（ $\left\{\begin{aligned}x&=\sin t \\y&=\cos t \end{aligned}\right.$ 形式的参数方程）。
 4. 为避免运动轨迹不理想，请避免在三角函数中出现小数。
 
 首先需要有一个函数`f(x)`。

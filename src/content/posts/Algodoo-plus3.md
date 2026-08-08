@@ -1,7 +1,7 @@
 ---
 title: Algodoo Plus：数组
 published: 2026-06-27
-updated: 2026-07-21
+updated: 2026-07-22
 description: '登 神 长 阶'
 image: './assets/cover/Algodoo-plus3.png'
 tags: ["Algodoo","数据类型"]
@@ -87,7 +87,7 @@ a = a + [111, ""]
 
 ```bash showLineNumbers=false title="举例"
 > a = ["array", "1"]
-["array", "1"]
+[array, 1]
 > a = a ++ [4]
 [array, 1, 4]
 ```
@@ -95,7 +95,7 @@ a = a + [111, ""]
 # 数组的用法（实战环节）
 
 > 在灰安教主的模板中，排行会根据该排行小球的`_teamcolor`而变化。  
-> 那如何在只有`_team`（1-10之间的正整数），通过修改排行的`oncollide`来改变排行的颜色呢？
+> 那如何在只有`_team`（1-10之间的正整数），通修改排行的`oncollide`来改变排行的颜色呢？
 
 <details>
 <summary>有一种实现方法如下所示（点击右边小三角展开）</summary>

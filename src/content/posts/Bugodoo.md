@@ -9,7 +9,7 @@ category: 'Algodoo'
 draft: false 
 lang: ''
 path: 'bugodoo'
-pinned: true
+pinned: false
 ---
 
 > [!WARNING]

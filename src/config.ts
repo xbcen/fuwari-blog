@@ -59,7 +59,7 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.Archive,
 		LinkPreset.About,
 		LinkPreset.Message,
-		CategoryLink("Algodoo"),
+		CategoryLink("Algodoo Plus"),
 	],
 };
 
