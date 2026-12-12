@@ -1,11 +1,11 @@
 :root {
-    --cm-radius: 12px;
-    --cm-card-border-width: 1px;
-    --cm-border-color: var(--line-divider);
-    --cm-card-border: var(--line-divider);
-    --cm-style-border-always: 1px solid var(--cm-card-border);
-    --cm-text-dark: rgb(255 255 255 / 0.75);
-    --cm-text-light: rgb(0 0 0 / 0.75);
+  --cm-radius: 12px;
+  --cm-card-border-width: 1px;
+  --cm-border-color: var(--line-divider);
+  --cm-card-border: var(--line-divider);
+  --cm-style-border-always: 1px solid var(--cm-card-border);
+  --cm-text-dark: rgb(255 255 255 / 0.75);
+  --cm-text-light: rgb(0 0 0 / 0.75);
 }
 
 #twikoo {
@@ -29,22 +29,22 @@
     stroke-width: 5;
   }
 
-  .el-button--primary {
+  .tk-button--primary {
     background-color: var(--primary);
     border-color: var(--primary);
   }
 
-  .el-button:not(.el-button--primary):not(.el-button--text) {
+  .tk-button:not(.tk-button--primary):not(.tk-button--text) {
     background-color: var(--card-bg);
   }
 
-  .el-button:not(.el-button--primary):not(.el-button--text):hover,
-  .el-button:not(.el-button--primary):not(.el-button--text):active,
-  .el-button:not(.el-button--primary):not(.el-button--text):focus {
+  .tk-button:not(.tk-button--primary):not(.tk-button--text):hover,
+  .tk-button:not(.tk-button--primary):not(.tk-button--text):active,
+  .tk-button:not(.tk-button--primary):not(.tk-button--text):focus {
     border-color: var(--primary);
   }
 
-  .el-button--primary.is-disabled {
+  .tk-button--primary.is-disabled {
     background-color: oklch(from var(--primary) l c h / 0.5);
     border-color: oklch(from var(--primary) l c h / 0.5);
   }
@@ -54,11 +54,11 @@
     border-color: var(--cm-card-border);
   }
 
-  .el-input__inner:focus,
-  .el-textarea__inner:focus {
+  .tk-input__inner:focus,
+  .tk-textarea__inner:focus {
     border-color: var(--primary);
   }
-/* tag样式 */
+  /* tag样式 */
   .tk-tag-red {
     color: #f56c6c !important;
   }
@@ -71,7 +71,7 @@
 .tk-expand {
   margin-top: -80px;
   padding-top: 80px !important;
-  position: relative;
+  position: rtkative;
   font-size: 0.85em !important;
 }
 body:not(.bg-loaded) .tk-expand {
@@ -88,7 +88,7 @@ body:not(.bg-loaded) .tk-expand {
   padding-top: 0 !important;
 }
 /* 加载环样式 */
-.el-loading-spinner {
+.tk-loading-spinner {
   left: 50%;
 }
 /* 文字颜色 */
@@ -101,7 +101,7 @@ body:not(.bg-loaded) .tk-expand {
   small,
   .tk-preview-container *,
   .tk-comments-count,
-  .el-input-group__prepend,
+  .tk-input-group__prepend,
   .tk-expand {
     color: var(--cm-text-dark);
   }
@@ -115,12 +115,12 @@ body:not(.bg-loaded) .tk-expand {
   small,
   .tk-preview-container *,
   .tk-comments-count,
-  .el-input-group__prepend,
+  .tk-input-group__prepend,
   .tk-expand {
     color: var(--cm-text-light);
   }
 
-  .el-button--primary span {
+  .tk-button--primary span {
     color: rgb(255, 255, 255);
   }
 }
@@ -135,7 +135,7 @@ body:not(.bg-loaded) .tk-expand {
   margin-bottom: 16px;
 }
 /* 直接固定高度，解决提交按钮有时高度不起作用的问题 */
-.tk-row.actions button.el-button {
+.tk-row.actions button.tk-button {
   height: 32px;
 }
 /* 解决图片大小超出范围问题 */
@@ -145,15 +145,15 @@ body:not(.bg-loaded) .tk-expand {
 }
 /* 圆角设置 */
 .tk-meta-input input {
-  border-top-right-radius: 12px;
-  border-bottom-right-radius: 12px;
+  border-top-right-radius: 12px !important;
+  border-bottom-right-radius: 12px !important;
 }
 .tk-meta-input div {
-  border-top-left-radius: 12px;
-  border-bottom-left-radius: 12px;
+  border-top-left-radius: 12px !important;
+  border-bottom-left-radius: 12px !important;
 }
 /* 输入框样式 */
-.tk-input.el-textarea textarea {
+.tk-input.tk-textarea textarea {
   border-radius: 12px;
   min-height: 150px !important;
   height: auto;
@@ -166,7 +166,7 @@ body:not(.bg-loaded) .tk-expand {
   .tk-main
     .tk-submit
     .tk-row.actions
-    button.el-button.tk-preview.el-button--cm-default.el-button--cm-small {
+    button.tk-button.tk-preview.tk-button--cm-default.tk-button--cm-small {
     display: none;
   }
 }
@@ -264,7 +264,7 @@ body:not(.bg-loaded) .tk-expand {
   }
 }
 /* 评论区按钮样式 */
-.tk-row.actions button.el-button {
+.tk-row.actions button.tk-button {
   border-radius: 12px !important;
 }
 /* 转移 Powered by Twikoo */

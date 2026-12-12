@@ -1,7 +1,7 @@
 ---
-import '../styles/comment.css';
+import "../styles/comment.css";
 
-const commentEnvId = 'https://pl.xbcen.dpdns.org/';  // envid配置
+const commentEnvId = "https://pl.xbcen.dpdns.org/"; // envid配置
 const { path } = Astro.props;
 ---
 
@@ -16,7 +16,7 @@ const { path } = Astro.props;
     // 如果脚本还没加载，则动态加载
     if (typeof twikoo === 'undefined') {
       const script = document.createElement("script");
-      script.src = "https://registry.npmmirror.com/twikoo/1.7.14/files/dist/twikoo.min.js";
+      script.src = "https://registry.npmmirror.com/twikoo/2.0.20/files/dist/twikoo.min.js";
       script.async = true;
       script.onload = () => {
         executeInit(container);
