@@ -1,5 +1,5 @@
 :root {
-  --cm-radius: 12px;
+  --cm-radius: 0.75rem;
   --cm-card-border-width: 1px;
   --cm-border-color: var(--line-divider);
   --cm-card-border: var(--line-divider);
@@ -30,9 +30,15 @@
   }
 
   .tk-button--primary {
+    
     background-color: var(--primary);
     border-color: var(--primary);
   }
+
+  .OwO-body {
+    background-color: var(--card-bg);
+  }
+
 
   .tk-button:not(.tk-button--primary):not(.tk-button--text) {
     background-color: var(--card-bg);
@@ -50,7 +56,7 @@
   }
 
   /* 边框颜色 */
-  .twikoo .tk-comments .tk-submit {
+  .twikoo .tk-comments .tk-submit, .OwO-items {
     border-color: var(--cm-card-border);
   }
 
@@ -144,17 +150,22 @@ body:not(.bg-loaded) .tk-expand {
   height: auto;
 }
 /* 圆角设置 */
-.tk-meta-input input {
-  border-top-right-radius: 12px !important;
-  border-bottom-right-radius: 12px !important;
+.tk-meta-input input, .OwO-body {
+  border-top-right-radius:  var(--cm-radius) !important;
+  border-bottom-right-radius:  var(--cm-radius) !important;
 }
-.tk-meta-input div {
-  border-top-left-radius: 12px !important;
-  border-bottom-left-radius: 12px !important;
+.tk-meta-input div, .OwO-body {
+  border-top-left-radius:  var(--cm-radius) !important;
+  border-bottom-left-radius:  var(--cm-radius) !important;
 }
+
+.tk-row.actions button.tk-button, .OwO-package-active, .OwO-packages li {
+  border-radius:  var(--cm-radius) !important;
+}
+
 /* 输入框样式 */
 .tk-input.tk-textarea textarea {
-  border-radius: 12px;
+  border-radius:  var(--cm-radius);
   min-height: 150px !important;
   height: auto;
 }
@@ -263,10 +274,7 @@ body:not(.bg-loaded) .tk-expand {
     display: none;
   }
 }
-/* 评论区按钮样式 */
-.tk-row.actions button.tk-button {
-  border-radius: 12px !important;
-}
+
 /* 转移 Powered by Twikoo */
 .tk-footer {
   display: none;
