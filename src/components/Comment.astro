@@ -16,7 +16,7 @@ const { path } = Astro.props;
     // 如果脚本还没加载，则动态加载
     if (typeof twikoo === 'undefined') {
       const script = document.createElement("script");
-      script.src = "https://registry.npmmirror.com/twikoo/2.0.20/files/dist/twikoo.min.js";
+      script.src = "https://registry.npmmirror.com/twikoo/latest/files/dist/twikoo.min.js";
       script.async = true;
       script.onload = () => {
         executeInit(container);
