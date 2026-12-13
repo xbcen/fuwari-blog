@@ -35,6 +35,7 @@ enum I18nKey {
 	license = "license",
 	commentCount = "commentCount",
 	messageCount = "messageCount",
+	visitorCount = "visitorCount",
 
 	notFound = "notFound",
 	notFoundMessage = "notFoundMessage",

@@ -38,6 +38,7 @@ export const tr: Translation = {
 	[Key.license]: "Lisans",
 	[Key.commentCount]: "yorumlar",
 	[Key.messageCount]: "mesajlar",
+	[Key.visitorCount]: "ziyaretçiler",
 
 	[Key.notFound]: "Sayfa Bulunamadı",
 	[Key.notFoundMessage]: "Aradığınız sayfa mevcut değil. Lütfen URL'yi kontrol edin veya ana sayfaya dönün.",

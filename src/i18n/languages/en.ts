@@ -38,6 +38,7 @@ export const en: Translation = {
 	[Key.license]: "License",
 	[Key.commentCount]: "comments",
 	[Key.messageCount]: "messages",
+	[Key.visitorCount]: "visitors",
 
 	[Key.notFound]: "Page Not Found",
 	[Key.notFoundMessage]:

@@ -38,6 +38,7 @@ export const ja: Translation = {
 	[Key.license]: "ライセンス",
 	[Key.commentCount]: "コメント",
 	[Key.messageCount]: "メッセージ",
+	[Key.visitorCount]: "訪問者",
 
 	[Key.notFound]: "ページが見つかりません",
 	[Key.notFoundMessage]:

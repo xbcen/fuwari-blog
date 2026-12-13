@@ -46,7 +46,6 @@ const { path } = Astro.props;
       envId: commentEnvId,
       urls: [path],
       includeReply: true,
-      visitors: true,
     }).then(res => {
       const placeholder = document.getElementById("twikoo-comment-count-placeholder");
       if (placeholder && res.length > 0) {
