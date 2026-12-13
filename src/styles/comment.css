@@ -24,29 +24,38 @@
     color: var(--btn-content) !important;
   }
 
+  .tk-pagination-pager.__current {
+    background-color: var(--primary);
+  }
+
+  .tk-admin {
+    backdrop-filter: blur(10px);
+    webkit-backdrop-filter: blur(10px);
+    background-color: transparent;
+  }
+
   .circular circle {
     stroke: var(--primary);
     stroke-width: 5;
   }
 
   .tk-button--primary {
-    
     background-color: var(--primary);
     border-color: var(--primary);
   }
 
-  .OwO-body {
+  .OwO-body, .tk-button:not(.tk-button--primary):not(.tk-button--text), .tk-panel {
     background-color: var(--card-bg);
   }
 
-
-  .tk-button:not(.tk-button--primary):not(.tk-button--text) {
-    background-color: var(--card-bg);
+  .tk-admin-warn {
+    background-color: var(--license-block-bg);
   }
 
   .tk-button:not(.tk-button--primary):not(.tk-button--text):hover,
   .tk-button:not(.tk-button--primary):not(.tk-button--text):active,
-  .tk-button:not(.tk-button--primary):not(.tk-button--text):focus {
+  .tk-button:not(.tk-button--primary):not(.tk-button--text):focus,
+  .tk-admin-warn {
     border-color: var(--primary);
   }
 
@@ -108,7 +117,8 @@ body:not(.bg-loaded) .tk-expand {
   .tk-preview-container *,
   .tk-comments-count,
   .tk-input-group__prepend,
-  .tk-expand {
+  .tk-expand,
+  .tk-admin-comment a {
     color: var(--cm-text-dark);
   }
 }
@@ -122,12 +132,17 @@ body:not(.bg-loaded) .tk-expand {
   .tk-preview-container *,
   .tk-comments-count,
   .tk-input-group__prepend,
-  .tk-expand {
+  .tk-expand,
+  .tk-admin-comment a {
     color: var(--cm-text-light);
   }
 
   .tk-button--primary span {
     color: rgb(255, 255, 255);
+  }
+
+  .tk-pagination-pager.__current {
+    color: var(--deep-text);
   }
 }
 /* 下面表情和按钮那一栏的设置 */
@@ -159,7 +174,7 @@ body:not(.bg-loaded) .tk-expand {
   border-bottom-left-radius:  var(--cm-radius) !important;
 }
 
-.tk-row.actions button.tk-button, .OwO-package-active, .OwO-packages li {
+.tk-row.actions button.tk-button, .OwO-package-active, .OwO-packages li, .tk-pagination-pager.__current {
   border-radius:  var(--cm-radius) !important;
 }
 
