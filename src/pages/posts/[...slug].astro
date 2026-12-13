@@ -14,6 +14,7 @@ import PostMetadata from "../../components/PostMeta.astro";
 import { profileConfig, siteConfig } from "../../config";
 import { formatDateToYYYYMMDD } from "../../utils/date-utils";
 import Comment from '../../components/Comment.astro';
+import UpdateNotice from '../../components/widget/UpdateNotice.astro';
 
 export async function getStaticPaths() {
 	const blogEntries = await getSortedPosts();
@@ -101,6 +102,8 @@ const jsonLd = {
                     {entry.data.title}
                 </div>
             </div>
+
+            <UpdateNotice published={entry.data.published} updated={entry.data.updated} thresholdDays={365} />
 
             <!-- metadata -->
             <div class="onload-animation">
